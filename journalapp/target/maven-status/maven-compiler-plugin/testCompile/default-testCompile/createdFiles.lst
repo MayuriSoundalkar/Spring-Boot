@@ -1,0 +1,4 @@
+JournalApp\JournalappApplicationTests.class
+JournalApp\Service\UserDetailsServiceImplTest.class
+JournalApp\Service\UserArgumentsProvider.class
+JournalApp\Service\UserServiceTests.class

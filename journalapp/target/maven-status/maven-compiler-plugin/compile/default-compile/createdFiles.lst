@@ -1,0 +1,15 @@
+JournalApp\Service\JournalEntryService.class
+JournalApp\config\Appconfg.class
+JournalApp\Controller\PublicController.class
+JournalApp\Controller\UserController.class
+JournalApp\entity\User$UserBuilder.class
+JournalApp\Service\UserDetailsServiceImpl.class
+JournalApp\entity\JournalEntry.class
+JournalApp\Service\UserService.class
+JournalApp\config\SpringSecurity.class
+JournalApp\Controller\AdminController.class
+JournalApp\JournalApplication.class
+JournalApp\Repository\JournalAppRepository.class
+JournalApp\Repository\UserRepository.class
+JournalApp\Controller\JournalEntryController2.class
+JournalApp\entity\User.class

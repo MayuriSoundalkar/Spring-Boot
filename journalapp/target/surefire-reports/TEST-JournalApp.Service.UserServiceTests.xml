@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="JournalApp.Service.UserServiceTests" time="0.027" tests="2" errors="0" skipped="2" failures="0" flakes="0">
+  <properties/>
+  <testcase name="testAdd(int, int, int)" classname="JournalApp.Service.UserServiceTests" time="0.0">
+    <skipped message="class JournalApp.Service.UserServiceTests is @Disabled"/>
+  </testcase>
+  <testcase name="testSaveNewUser(User)" classname="JournalApp.Service.UserServiceTests" time="0.0">
+    <skipped message="class JournalApp.Service.UserServiceTests is @Disabled"/>
+  </testcase>
+</testsuite>
